@@ -15,7 +15,7 @@
     "jose": "^6.0.11",
     "jsonwebtoken": "^9.0.2",
     "mongoose": "^8.14.3",
-    "next": "15.3.2",
+    "next": "^15.5.31",
     "qrcode.react": "^4.2.0",
     "react": "^19.0.0",
     "react-dom": "^19.0.0"
